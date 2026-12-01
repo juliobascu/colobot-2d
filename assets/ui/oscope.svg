@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <rect width="200" height="60" fill="#020805"/>
+  <path class="wave" d="M0 30 Q25 10 50 30 T100 30 T150 30 T200 30" fill="none" stroke="#39ff14" stroke-width="1.5" opacity="0.9"/>
+  <path d="M0 40 Q25 50 50 40 T100 40 T150 40 T200 40" fill="none" stroke="#39ff1466" stroke-width="1"/>
+</svg>

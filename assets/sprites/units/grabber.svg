@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ef9ff"/>
+      <stop offset="100%" stop-color="#1a8f9a"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="1.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <ellipse cx="32" cy="56" rx="16" ry="4" fill="#0006"/>
+  <rect x="14" y="30" width="14" height="18" rx="2" fill="#1b2630" stroke="#39ff14" stroke-width="1"/>
+  <rect x="36" y="30" width="14" height="18" rx="2" fill="#1b2630" stroke="#39ff14" stroke-width="1"/>
+  <rect x="18" y="18" width="28" height="22" rx="4" fill="url(#g)" stroke="#0a3" stroke-width="1"/>
+  <rect x="24" y="8" width="16" height="14" rx="3" fill="#b8fff5" stroke="#39ff14" stroke-width="1" filter="url(#glow)"/>
+  <circle cx="28" cy="14" r="2" fill="#39ff14"/>
+  <circle cx="36" cy="14" r="2" fill="#39ff14"/>
+  <rect x="44" y="22" width="16" height="7" rx="2" fill="#00c9a7" stroke="#39ff14" stroke-width="0.8"/>
+  <rect x="56" y="18" width="5" height="5" rx="1" fill="#39ff14"/>
+</svg>

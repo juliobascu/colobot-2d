@@ -1,0 +1,18 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://www.fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+This project (Colobot 2D remake) incorporates data files from
+Colobot: Gold Edition (https://github.com/colobot/colobot-data),
+released under the GNU General Public License v3.
+
+The full GPL-3.0 text is available at:
+https://www.gnu.org/licenses/gpl-3.0.txt
+
+By distributing this project you must comply with GPL-3.0
+(source code available, same license for derivatives, etc.).
+
+See CREDITS.md for asset attribution.

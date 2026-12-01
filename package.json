@@ -1,0 +1,10 @@
+{
+  "name": "colobot-2d",
+  "version": "1.0.0",
+  "description": "Remake 2D inspirado en Colobot Gold Edition con assets intercambiables",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve . -p 5173",
+    "dev": "npx --yes serve . -p 5173"
+  }
+}

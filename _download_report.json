@@ -1,0 +1,131 @@
+{
+  "saved": [
+    {
+      "name": "humano.png",
+      "size": 30155,
+      "ok": true,
+      "remote": "human.png"
+    },
+    {
+      "name": "robot_grabber.png",
+      "size": 33324,
+      "ok": true,
+      "remote": "botgr.png"
+    },
+    {
+      "name": "robot_shooter.png",
+      "size": 31198,
+      "ok": true,
+      "remote": "botfr.png"
+    },
+    {
+      "name": "convertidor.png",
+      "size": 33123,
+      "ok": true,
+      "remote": "convert.png"
+    },
+    {
+      "name": "fabrica.png",
+      "size": 28989,
+      "ok": true,
+      "remote": "factory.png"
+    },
+    {
+      "name": "radar.png",
+      "size": 32415,
+      "ok": true,
+      "remote": "radar.png"
+    },
+    {
+      "name": "derrick.png",
+      "size": 32357,
+      "ok": true,
+      "remote": "derrick.png"
+    },
+    {
+      "name": "torre_defensa.png",
+      "size": 33022,
+      "ok": true,
+      "remote": "tower.png"
+    },
+    {
+      "name": "investigacion.png",
+      "size": 33570,
+      "ok": true,
+      "remote": "research.png"
+    },
+    {
+      "name": "planta_energia.png",
+      "size": 7306,
+      "ok": true,
+      "remote": "power.png"
+    },
+    {
+      "name": "celda_energia.png",
+      "size": 32081,
+      "ok": true,
+      "remote": "energy.png"
+    },
+    {
+      "name": "nave.png",
+      "size": 27686,
+      "ok": true,
+      "remote": "base.png"
+    },
+    {
+      "name": "mineral_titanio.png",
+      "size": 6202,
+      "ok": true,
+      "remote": "titanore.png"
+    },
+    {
+      "name": "titanio.png",
+      "size": 6473,
+      "ok": true,
+      "remote": "titan.png"
+    },
+    {
+      "name": "mineral_uranio.png",
+      "size": 6421,
+      "ok": true,
+      "remote": "uranore.png"
+    },
+    {
+      "name": "hormiga.png",
+      "size": 28971,
+      "ok": true,
+      "remote": "ant.png"
+    },
+    {
+      "name": "arana.png",
+      "size": 29881,
+      "ok": true,
+      "remote": "spider.png"
+    },
+    {
+      "name": "suelo.png",
+      "size": 446177,
+      "ok": true,
+      "remote": "https://raw.githubusercontent.com/colobot/colobot-data/dev/textures/green01.png"
+    },
+    {
+      "name": "suelo_alt.png",
+      "size": 529452,
+      "ok": true,
+      "remote": "https://raw.githubusercontent.com/colobot/colobot-data/dev/textures/green02.png"
+    },
+    {
+      "name": "roca.png",
+      "size": 99772,
+      "ok": true,
+      "remote": "https://raw.githubusercontent.com/colobot/colobot-data/dev/textures/dirty08.png"
+    },
+    {
+      "name": "agua.png",
+      "size": 80007,
+      "ok": true,
+      "remote": "https://raw.githubusercontent.com/colobot/colobot-data/dev/textures/water12.png"
+    }
+  ],
+  "fallbacks": []
+}

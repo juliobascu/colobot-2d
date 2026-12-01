@@ -1,0 +1,9 @@
+START
+SRC=C:\Users\Jawy\.cursor\projects\f-colobot-new\assets
+DST=F:\colobot new\assets\drop
+SRC_FILES=agua.jpg,almacen.jpg,arana.jpg,c__Users_Jawy_AppData_Roaming_Cursor_User_workspaceStorage_2a3c85b96e8033fcd587f92432cbd481_images_image-03c98a2f-dab6-4461-bb6b-34e5e934db7a.png,c__Users_Jawy_AppData_Roaming_Cursor_User_workspaceStorage_2a3c85b96e8033fcd587f92432cbd481_images_image-66fbad77-83ea-4899-bdcd-ae73992897e3.png,c__Users_Jawy_AppData_Roaming_Cursor_User_workspaceStorage_2a3c85b96e8033fcd587f92432cbd481_images_image-9a3e7c39-7d2c-4016-8c32-519017dfe186.png,c__Users_Jawy_AppData_Roaming_Cursor_User_workspaceStorage_2a3c85b96e8033fcd587f92432cbd481_images_image-e6523309-8c61-4171-9e76-28ec36065532.png,caja_almacen.jpg,celda_energia.jpg,convertidor.jpg,derrick.jpg,estacion_recarga.jpg,fabrica.jpg,hormiga.jpg,hud-btn.jpg,hud-metal.jpg,hud-wireframe.jpg,humano.jpg,investigacion.jpg,marcador_ore.jpg,mineral_titanio.jpg,mineral_uranio.jpg,nave.jpg,planta_energia.jpg,radar.jpg,robot_builder.jpg,robot_courier.jpg,robot_grabber.jpg,robot_healer.jpg,robot_recycler.jpg,robot_shooter.jpg,robot_sniffer.jpg,roca.jpg,suelo.jpg,suelo_alt.jpg,titanio.jpg,torre_defensa.jpg
+OK robot_builder.png size=64x64 mode=RGBA bytes=7234 cropped=489x608 alpha0=1843 src=robot_builder.jpg
+OK robot_recycler.png size=64x64 mode=RGBA bytes=7281 cropped=844x636 alpha0=1829 src=robot_recycler.jpg
+OK robot_courier.png size=64x64 mode=RGBA bytes=6169 cropped=822x520 alpha0=2326 src=robot_courier.jpg
+OK robot_healer.png size=64x64 mode=RGBA bytes=8196 cropped=637x747 alpha0=1708 src=robot_healer.jpg
+DONE written=4/4

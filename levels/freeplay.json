@@ -1,0 +1,59 @@
+{
+  "id": "freeplay",
+  "name": "Juego libre",
+  "randomizeSpawns": true,
+  "alienMinAwayTiles": 30,
+  "generateMap": {
+    "w": 96,
+    "h": 72,
+    "lakes": 14,
+    "rockClusters": 36,
+    "altPatches": 48,
+    "clearTx": 7,
+    "clearTy": 7,
+    "clearR": 8
+  },
+  "briefing": "Planeta grande. Ti/U/E, nidos, tormentas y una Reina lejos. Houston, Intercambio, Phazer y Pararrayos disponibles.",
+  "objective": null,
+  "player": { "tx": 8, "ty": 8 },
+  "bots": [],
+  "buildings": [
+    { "kind": "spaceship", "tx": 7, "ty": 7 }
+  ],
+  "items": [
+    { "kind": "titanium", "tx": 9, "ty": 8, "nearShip": true, "starter": true },
+    { "kind": "titaniumOre", "tx": 10, "ty": 8, "nearShip": true },
+    { "kind": "titaniumOre", "tx": 11, "ty": 9, "nearShip": true },
+    { "kind": "titaniumOre", "tx": 10, "ty": 10, "nearShip": true },
+    { "kind": "titaniumOre", "tx": 9, "ty": 10, "nearShip": true },
+    { "kind": "titaniumOre", "tx": 12, "ty": 8, "nearShip": true },
+    { "kind": "titaniumOre", "tx": 11, "ty": 7, "nearShip": true },
+    { "kind": "titaniumOre", "tx": 8, "ty": 10, "nearShip": true },
+    { "kind": "titaniumOre", "tx": 12, "ty": 10, "nearShip": true }
+  ],
+  "oreSpots": [
+    { "kind": "titaniumOre", "amount": 18, "band": "near" },
+    { "kind": "titaniumOre", "amount": 22, "band": "near" },
+    { "kind": "titaniumOre", "amount": 20, "band": "mid" },
+    { "kind": "titaniumOre", "amount": 24, "band": "mid" },
+    { "kind": "titaniumOre", "amount": 28, "band": "mid" },
+    { "kind": "titaniumOre", "amount": 30, "band": "far" },
+    { "kind": "titaniumOre", "amount": 26, "band": "far" },
+    { "kind": "uraniumOre", "amount": 14, "band": "mid" },
+    { "kind": "uraniumOre", "amount": 16, "band": "far" },
+    { "kind": "uraniumOre", "amount": 12, "band": "far" },
+    { "kind": "energy", "amount": 99, "band": "near" },
+    { "kind": "energy", "amount": 99, "band": "mid" },
+    { "kind": "energy", "amount": 99, "band": "far" }
+  ],
+  "nests": [
+    { "kind": "ant", "spawnEvery": 40, "maxAlive": 7, "initial": 2, "band": "far" },
+    { "kind": "ant", "spawnEvery": 48, "maxAlive": 6, "initial": 2, "band": "far" },
+    { "kind": "spider", "spawnEvery": 55, "maxAlive": 4, "initial": 1, "band": "far" },
+    { "kind": "spider", "spawnEvery": 65, "maxAlive": 5, "initial": 1, "band": "far" }
+  ],
+  "aliens": [
+    { "kind": "queen", "band": "far" }
+  ],
+  "stockpile": { "titanium": 0 }
+}

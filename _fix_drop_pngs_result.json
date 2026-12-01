@@ -1,0 +1,167 @@
+{
+  "ok": true,
+  "files": [
+    {
+      "file": "F:\\colobot new\\assets\\drop\\humano.png",
+      "stem": "humano",
+      "actions": [
+        "no_change_needed"
+      ],
+      "before": {
+        "size": [
+          64,
+          64
+        ],
+        "mode": "RGBA",
+        "alpha_zero": 3365,
+        "alpha_gt_200": 543,
+        "total_pixels": 4096,
+        "white_non_edge_opaque": 0,
+        "non_edge_opaque": 543,
+        "white_ratio_non_edge": 0.0,
+        "bbox": [
+          21,
+          5,
+          48,
+          57
+        ],
+        "bbox_wh": [
+          27,
+          52
+        ]
+      },
+      "saved": false,
+      "after": {
+        "size": [
+          64,
+          64
+        ],
+        "mode": "RGBA",
+        "alpha_zero": 3365,
+        "alpha_gt_200": 543,
+        "total_pixels": 4096,
+        "white_non_edge_opaque": 0,
+        "non_edge_opaque": 543,
+        "white_ratio_non_edge": 0.0,
+        "bbox": [
+          21,
+          5,
+          48,
+          57
+        ],
+        "bbox_wh": [
+          27,
+          52
+        ]
+      }
+    },
+    {
+      "file": "F:\\colobot new\\assets\\drop\\robot_grabber.png",
+      "stem": "robot_grabber",
+      "actions": [
+        "no_change_needed"
+      ],
+      "before": {
+        "size": [
+          64,
+          64
+        ],
+        "mode": "RGBA",
+        "alpha_zero": 3024,
+        "alpha_gt_200": 855,
+        "total_pixels": 4096,
+        "white_non_edge_opaque": 0,
+        "non_edge_opaque": 855,
+        "white_ratio_non_edge": 0.0,
+        "bbox": [
+          10,
+          9,
+          55,
+          49
+        ],
+        "bbox_wh": [
+          45,
+          40
+        ]
+      },
+      "saved": false,
+      "after": {
+        "size": [
+          64,
+          64
+        ],
+        "mode": "RGBA",
+        "alpha_zero": 3024,
+        "alpha_gt_200": 855,
+        "total_pixels": 4096,
+        "white_non_edge_opaque": 0,
+        "non_edge_opaque": 855,
+        "white_ratio_non_edge": 0.0,
+        "bbox": [
+          10,
+          9,
+          55,
+          49
+        ],
+        "bbox_wh": [
+          45,
+          40
+        ]
+      }
+    },
+    {
+      "file": "F:\\colobot new\\assets\\drop\\convertidor.png",
+      "stem": "convertidor",
+      "actions": [
+        "no_change_needed"
+      ],
+      "before": {
+        "size": [
+          72,
+          72
+        ],
+        "mode": "RGBA",
+        "alpha_zero": 3084,
+        "alpha_gt_200": 1904,
+        "total_pixels": 5184,
+        "white_non_edge_opaque": 0,
+        "non_edge_opaque": 1904,
+        "white_ratio_non_edge": 0.0,
+        "bbox": [
+          18,
+          8,
+          68,
+          71
+        ],
+        "bbox_wh": [
+          50,
+          63
+        ]
+      },
+      "saved": false,
+      "after": {
+        "size": [
+          72,
+          72
+        ],
+        "mode": "RGBA",
+        "alpha_zero": 3084,
+        "alpha_gt_200": 1904,
+        "total_pixels": 5184,
+        "white_non_edge_opaque": 0,
+        "non_edge_opaque": 1904,
+        "white_ratio_non_edge": 0.0,
+        "bbox": [
+          18,
+          8,
+          68,
+          71
+        ],
+        "bbox_wh": [
+          50,
+          63
+        ]
+      }
+    }
+  ]
+}

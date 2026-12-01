@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "name": "Colobot 2D — pixel art IA",
+    "version": "1.5.0",
+    "tileSize": 64,
+    "notes": "PNG IA con transparencia en assets/drop/. Animaciones = luces encima (Renderer), no deforman el sprite."
+  },
+  "tiles": {
+    "ground": {
+      "src": "assets/drop/suelo.png",
+      "fallbackSrc": "assets/sprites/tiles/ground.svg",
+      "fallback": "#4caf50"
+    },
+    "groundAlt": {
+      "src": "assets/drop/suelo_alt.png",
+      "fallbackSrc": "assets/sprites/tiles/ground_alt.svg",
+      "fallback": "#66bb6a"
+    },
+    "rock": {
+      "src": "assets/drop/roca.png",
+      "fallbackSrc": "assets/sprites/tiles/rock.svg",
+      "fallback": "#8d6e63"
+    },
+    "water": {
+      "src": "assets/drop/agua.png",
+      "fallbackSrc": "assets/sprites/tiles/water.svg",
+      "fallback": "#42a5f5"
+    }
+  },
+  "units": {
+    "astronaut": {
+      "src": "assets/drop/humano.png",
+      "fallbackSrc": "assets/sprites/units/astronaut.svg",
+      "fallback": "#ffe082",
+      "size": 56,
+      "label": "Astronauta"
+    },
+    "grabber": {
+      "src": "assets/drop/robot_grabber.png",
+      "fallbackSrc": "assets/sprites/units/grabber.svg",
+      "fallback": "#26c6da",
+      "size": 58,
+      "label": "Grabber"
+    },
+    "shooter": {
+      "src": "assets/drop/robot_shooter.png",
+      "fallbackSrc": "assets/sprites/units/shooter.svg",
+      "fallback": "#ef5350",
+      "size": 58,
+      "label": "Shooter"
+    },
+    "phazer": {
+      "src": "assets/drop/robot_shooter.png",
+      "fallbackSrc": "assets/sprites/units/phazer.svg",
+      "fallback": "#ab47bc",
+      "size": 58,
+      "label": "Phazer"
+    },
+    "sniffer": {
+      "src": "assets/drop/robot_sniffer.png",
+      "fallbackSrc": "assets/sprites/units/sniffer.svg",
+      "fallback": "#26a69a",
+      "size": 58,
+      "label": "Sniffer"
+    },
+    "builder": {
+      "src": "assets/drop/robot_builder.png",
+      "fallbackSrc": "assets/sprites/units/grabber.svg",
+      "fallback": "#ffb74d",
+      "size": 58,
+      "label": "Builder"
+    },
+    "recycler": {
+      "src": "assets/drop/robot_recycler.png",
+      "fallbackSrc": "assets/sprites/units/grabber.svg",
+      "fallback": "#ba68c8",
+      "size": 58,
+      "label": "Recycler"
+    },
+    "courier": {
+      "src": "assets/drop/robot_courier.png",
+      "fallbackSrc": "assets/sprites/units/grabber.svg",
+      "fallback": "#66bb6a",
+      "size": 56,
+      "label": "Courier"
+    },
+    "healer": {
+      "src": "assets/drop/robot_healer.png",
+      "fallbackSrc": "assets/sprites/units/grabber.svg",
+      "fallback": "#4fc3f7",
+      "size": 58,
+      "label": "Healer"
+    }
+  },
+  "buildings": {
+    "spaceship": {
+      "src": "assets/drop/nave.png",
+      "fallbackSrc": "assets/sprites/buildings/spaceship.svg",
+      "fallback": "#90caf9",
+      "size": 96,
+      "label": "Nave"
+    },
+    "converter": {
+      "src": "assets/drop/convertidor.png",
+      "fallbackSrc": "assets/sprites/buildings/converter.svg",
+      "fallback": "#ffca28",
+      "size": 72,
+      "label": "Convertidor",
+      "costTitanium": 1
+    },
+    "botFactory": {
+      "src": "assets/drop/fabrica.png",
+      "fallbackSrc": "assets/sprites/buildings/bot_factory.svg",
+      "fallback": "#7e57c2",
+      "size": 80,
+      "label": "Fábrica de bots",
+      "costTitanium": 2
+    },
+    "powerPlant": {
+      "src": "assets/drop/planta_energia.png",
+      "fallbackSrc": "assets/sprites/buildings/power_plant.svg",
+      "fallback": "#66bb6a",
+      "size": 72,
+      "label": "Planta de energía",
+      "costTitanium": 1
+    },
+    "powerStation": {
+      "src": "assets/drop/estacion_recarga.png",
+      "fallbackSrc": "assets/sprites/buildings/power_station.svg",
+      "fallback": "#43a047",
+      "size": 68,
+      "label": "Estación de recarga",
+      "costTitanium": 1,
+      "batteryMax": 5
+    },
+    "solarPanel": {
+      "src": "assets/drop/planta_energia.png",
+      "fallbackSrc": "assets/sprites/buildings/solar_panel.svg",
+      "fallback": "#5c6bc0",
+      "size": 56,
+      "label": "Panel solar",
+      "costTitanium": 1
+    },
+    "derrick": {
+      "src": "assets/drop/derrick.png",
+      "fallbackSrc": "assets/sprites/buildings/derrick.svg",
+      "fallback": "#b0bec5",
+      "size": 72,
+      "label": "Torre de extracción",
+      "costTitanium": 1
+    },
+    "defenseTower": {
+      "src": "assets/drop/torre_defensa.png",
+      "fallbackSrc": "assets/sprites/buildings/defense_tower.svg",
+      "fallback": "#ff7043",
+      "size": 72,
+      "label": "Torre de defensa",
+      "costTitanium": 2
+    },
+    "researchCenter": {
+      "src": "assets/drop/investigacion.png",
+      "fallbackSrc": "assets/sprites/buildings/research_center.svg",
+      "fallback": "#ab47bc",
+      "size": 72,
+      "label": "Centro de investigación",
+      "costTitanium": 2
+    },
+    "repairCenter": {
+      "src": "assets/drop/estacion_recarga.png",
+      "fallbackSrc": "assets/sprites/buildings/repair_center.svg",
+      "fallback": "#43a047",
+      "size": 68,
+      "label": "Centro de reparación",
+      "costTitanium": 2
+    },
+    "nuclearPlant": {
+      "src": "assets/drop/planta_energia.png",
+      "fallbackSrc": "assets/sprites/buildings/nuclear_plant.svg",
+      "fallback": "#9ccc65",
+      "size": 72,
+      "label": "Planta nuclear",
+      "costTitanium": 3
+    },
+    "lightningConductor": {
+      "src": "assets/drop/torre_defensa.png",
+      "fallbackSrc": "assets/sprites/buildings/lightning_conductor.svg",
+      "fallback": "#ffee58",
+      "size": 64,
+      "label": "Pararrayos",
+      "costTitanium": 2
+    },
+    "exchangePost": {
+      "src": "assets/drop/almacen.png",
+      "fallbackSrc": "assets/sprites/buildings/exchange_post.svg",
+      "fallback": "#5c6bc0",
+      "size": 64,
+      "label": "Puesto de intercambio",
+      "costTitanium": 2
+    },
+    "vault": {
+      "src": "assets/drop/caja_almacen.png",
+      "fallbackSrc": "assets/sprites/buildings/vault.svg",
+      "fallback": "#455a64",
+      "size": 64,
+      "label": "Bóveda",
+      "costTitanium": 2,
+      "capacity": 50
+    },
+    "houston": {
+      "src": "assets/drop/radar.png",
+      "fallbackSrc": "assets/sprites/buildings/houston.svg",
+      "fallback": "#90caf9",
+      "size": 72,
+      "label": "Antena Houston",
+      "costTitanium": 3
+    },
+    "radarStation": {
+      "src": "assets/drop/radar.png",
+      "fallbackSrc": "assets/sprites/buildings/radar_station.svg",
+      "fallback": "#29b6f6",
+      "size": 72,
+      "label": "Estación de radar",
+      "costTitanium": 1
+    },
+    "storagePad": {
+      "src": "assets/drop/almacen.png",
+      "fallbackSrc": "assets/sprites/buildings/storage_pad.svg",
+      "fallback": "#00e5ff",
+      "size": 64,
+      "label": "Zona de almacén",
+      "costTitanium": 0,
+      "capacity": 99
+    },
+    "storageCrate": {
+      "src": "assets/drop/caja_almacen.png",
+      "fallbackSrc": "assets/sprites/buildings/storage_crate.svg",
+      "fallback": "#8d6e63",
+      "size": 56,
+      "label": "Caja de almacenamiento",
+      "costTitanium": 1,
+      "capacity": 20
+    }
+  },
+  "items": {
+    "titaniumOre": {
+      "src": "assets/drop/mineral_titanio.png",
+      "fallbackSrc": "assets/sprites/items/titanium_ore.svg",
+      "fallback": "#a1887f",
+      "size": 36,
+      "label": "Mineral de titanio"
+    },
+    "titanium": {
+      "src": "assets/drop/titanio.png",
+      "fallbackSrc": "assets/sprites/items/titanium.svg",
+      "fallback": "#eceff1",
+      "size": 36,
+      "label": "Titanio"
+    },
+    "powerCell": {
+      "src": "assets/drop/celda_energia.png",
+      "fallbackSrc": "assets/sprites/items/power_cell.svg",
+      "fallback": "#ffee58",
+      "size": 32,
+      "label": "Celda de energía"
+    },
+    "nuclearCell": {
+      "src": "assets/drop/celda_energia.png",
+      "fallbackSrc": "assets/sprites/items/nuclear_cell.svg",
+      "fallback": "#c6ff00",
+      "size": 32,
+      "label": "Celda nuclear"
+    },
+    "uraniumOre": {
+      "src": "assets/drop/mineral_uranio.png",
+      "fallbackSrc": "assets/sprites/items/uranium_ore.svg",
+      "fallback": "#9ccc65",
+      "size": 36,
+      "label": "Mineral de uranio"
+    },
+    "scrap": {
+      "src": "assets/drop/mineral_titanio.png",
+      "fallbackSrc": "assets/sprites/items/titanium_ore.svg",
+      "fallback": "#8d6e63",
+      "size": 32,
+      "label": "Chatarra"
+    },
+    "oreMarker": {
+      "src": "assets/drop/marcador_ore.png",
+      "fallbackSrc": "assets/sprites/items/ore_marker.svg",
+      "fallback": "#e53935",
+      "size": 28,
+      "label": "Marcador de depósito"
+    }
+  },
+  "aliens": {
+    "ant": {
+      "src": "assets/drop/hormiga.png",
+      "fallbackSrc": "assets/sprites/aliens/ant.svg",
+      "fallback": "#8d6e63",
+      "size": 52,
+      "label": "Hormiga alienígena"
+    },
+    "spider": {
+      "src": "assets/drop/arana.png",
+      "fallbackSrc": "assets/sprites/aliens/spider.svg",
+      "fallback": "#6d4c41",
+      "size": 56,
+      "label": "Araña alienígena"
+    },
+    "queen": {
+      "src": "assets/drop/arana.png",
+      "fallbackSrc": "assets/sprites/aliens/queen.svg",
+      "fallback": "#5d4037",
+      "size": 72,
+      "label": "Reina alienígena"
+    }
+  },
+  "ui": {
+    "panelBg": "#101828f2",
+    "accent": "#00e5ff",
+    "danger": "#ff5252",
+    "text": "#f5f7fa",
+    "muted": "#90a4ae",
+    "fog": "#070b14",
+    "fogMemory": "#000000aa",
+    "coach": "#1a237e",
+    "coachBorder": "#00e5ff"
+  },
+  "sounds": {
+    "enabled": false,
+    "pickup": "assets/sounds/pickup.wav",
+    "build": "assets/sounds/build.wav",
+    "shoot": "assets/sounds/shoot.wav",
+    "convert": "assets/sounds/convert.wav"
+  }
+}

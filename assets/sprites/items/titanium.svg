@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <ellipse cx="32" cy="58" rx="14" ry="3" fill="#0005"/>
+  <rect x="18" y="22" width="28" height="32" rx="2" fill="#37474f" stroke="#90a4ae" stroke-width="1.5"/>
+  <rect x="22" y="26" width="20" height="8" fill="#cfd8dc"/>
+  <rect x="22" y="38" width="20" height="8" fill="#b0bec5"/>
+  <rect x="22" y="48" width="20" height="4" fill="#39ff14" opacity="0.7"/>
+  <text x="32" y="20" text-anchor="middle" font-size="8" fill="#39ff14" font-family="monospace">Ti</text>
+</svg>
